@@ -295,7 +295,16 @@ details.model summary{font-weight:700;cursor:pointer}
       <li data-l="18"><a href="lesson-18-friction-lab.html"><span class="dot" aria-hidden="true"></span><span class="st">Friction and the friction lab</span></a></li>
       <li data-l="19"><a href="lesson-19-forces-review.html"><span class="dot" aria-hidden="true"></span><span class="st">Forces review and practice test</span></a></li>
       </ul></div>
-  <div class="soonu"><b>Unit 3: Energy</b><br>Coming soon</div>
+    <div class="su" data-u="20,21,22,23,24,25"><a class="suh" href="#unit3">Unit 3: Energy<span class="sup"></span></a>
+      <ul class="sl">
+      <li data-l="20"><a href="lesson-20-intro-to-work-and-energy.html"><span class="dot" aria-hidden="true"></span><span class="st">Introduction to work and energy</span></a></li>
+      <li data-l="21"><a href="lesson-21-kinetic-and-potential-energy.html"><span class="dot" aria-hidden="true"></span><span class="st">Kinetic and gravitational potential energy</span></a></li>
+      <li data-l="22"><a href="lesson-22-conservation-of-energy.html"><span class="dot" aria-hidden="true"></span><span class="st">Conservation of mechanical energy</span></a></li>
+      <li data-l="23"><a href="lesson-23-efficiency.html"><span class="dot" aria-hidden="true"></span><span class="st">Efficiency</span></a></li>
+      <li data-l="24"><a href="lesson-24-power.html"><span class="dot" aria-hidden="true"></span><span class="st">Power and the kilowatt-hour</span></a></li>
+      <li data-l="25"><a href="lesson-25-thermal-energy-and-heat.html"><span class="dot" aria-hidden="true"></span><span class="st">Thermal energy, temperature and heat transfer</span></a></li>
+      </ul></div>
+
 </nav>
 <div class="content">
 <main>
@@ -379,8 +388,23 @@ details.model summary{font-weight:700;cursor:pointer}
 </div></section>
 
 <section class="play unit" id="unit3"><div class="wrap">
-  <h2>Unit 3: Energy <span class="tag">Coming soon</span></h2>
-  <p class="blurb">Work, energy and power. Lessons will be added after Forces.</p>
+  <h2>Unit 3: Energy <span class="tag">6 lessons, 20 to 25</span></h2>
+  <p class="blurb">Work, kinetic and potential energy, conservation of energy, efficiency, power and thermal energy.</p>
+  <h3>Work and energy</h3>
+  <ul class="lesson-list">
+    <li data-l="20"><div class="jn">20</div><div><a href="lesson-20-intro-to-work-and-energy.html">Introduction to work and energy</a><small>Work = force times distance, positive and negative work. About 75 minutes</small><span class="lstat" aria-live="polite"></span><span class="lbar"><i></i></span></div></li>
+    <li data-l="21"><div class="jn">21</div><div><a href="lesson-21-kinetic-and-potential-energy.html">Kinetic and gravitational potential energy</a><small>Ek, Eg and the work-energy theorem. About 75 minutes</small><span class="lstat" aria-live="polite"></span><span class="lbar"><i></i></span></div></li>
+  </ul>
+  <h3>Conservation, efficiency and power</h3>
+  <ul class="lesson-list">
+    <li data-l="22"><div class="jn">22</div><div><a href="lesson-22-conservation-of-energy.html">Conservation of mechanical energy</a><small>Speeds and heights from energy. About 90 minutes</small><span class="lstat" aria-live="polite"></span><span class="lbar"><i></i></span></div></li>
+    <li data-l="23"><div class="jn">23</div><div><a href="lesson-23-efficiency.html">Efficiency</a><small>How much energy is useful. About 60 minutes</small><span class="lstat" aria-live="polite"></span><span class="lbar"><i></i></span></div></li>
+    <li data-l="24"><div class="jn">24</div><div><a href="lesson-24-power.html">Power and the kilowatt-hour</a><small>Energy per second and the cost of electricity. About 60 minutes</small><span class="lstat" aria-live="polite"></span><span class="lbar"><i></i></span></div></li>
+  </ul>
+  <h3>Thermal energy</h3>
+  <ul class="lesson-list">
+    <li data-l="25"><div class="jn">25</div><div><a href="lesson-25-thermal-energy-and-heat.html">Thermal energy, temperature and heat transfer</a><small>Conduction, convection, radiation. About 60 minutes</small><span class="lstat" aria-live="polite"></span><span class="lbar"><i></i></span></div></li>
+  </ul>
 </div></section>
 </main>
 <footer><div class="wrap"><p>These lessons support, and do not replace, the material from your teacher. Your progress is saved in this browser. To keep it safe and use it on any device, type your name in the yellow bar at the top of a lesson, or in the menu on this page.</p></div></footer>
@@ -388,7 +412,7 @@ details.model summary{font-weight:700;cursor:pointer}
 </div>
 <script>
 (function(){
-var SECS={"0": 9, "1": 8, "2": 8, "3": 8, "4": 7, "5": 9, "6": 8, "7": 8, "8": 8, "9": 9, "10": 7, "11": 9, "12": 8, "13": 7, "14": 8, "15": 10, "16": 8, "17": 8, "18": 7, "19": 8};
+var SECS={"0": 9, "1": 8, "2": 8, "3": 8, "4": 7, "5": 9, "6": 8, "7": 8, "8": 8, "9": 9, "10": 7, "11": 9, "12": 8, "13": 7, "14": 8, "15": 10, "16": 8, "17": 8, "18": 7, "19": 8, "20": 9, "21": 8, "22": 8, "23": 5, "24": 7, "25": 8};
 var CFG=window.SPH_CONFIG||{};var NAMEKEY='sph3u-kin-name';
 function ls(k){try{return window.localStorage.getItem(k);}catch(e){return null;}}
 function done(n){var raw=ls('sph3u-kin-l'+n);if(!raw)return 0;try{var o=JSON.parse(raw),c=0;Object.keys(o.d||{}).forEach(function(k){if(/^s\d+$/.test(k)&&o.d[k]===true)c++;});return Math.min(c,SECS[n]);}catch(e){return 0;}}
