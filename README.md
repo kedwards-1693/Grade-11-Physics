@@ -13,6 +13,7 @@ Open **index.html** (or the site link for this repository). The menu on the left
 | Unit 1: Kinematics | 0 to 11 | Math warm-up, scalars and vectors, motion graphs, acceleration, the Big Five equations, free fall, 2-D vectors, projectile motion, the Vernier labs, review and practice test |
 | Unit 2: Forces | 12 to 19 | Newton's three laws, free body diagrams, the normal force, universal gravitation, friction and the friction lab, review and practice test |
 | Unit 3: Energy | 20 to 32 | Work, kinetic and potential energy, conservation of energy, efficiency, power, thermal energy, specific heat, heating curves, nuclear physics, half-life, decay, binding energy, review and practice test |
+| Unit 4: Waves and Sound | 33 to 35 | Introduction to waves, wave speed and frequency, the Doppler effect, wave interference, superposition and standing waves |
 
 ## How to use
 
@@ -25,6 +26,6 @@ Open **index.html** (or the site link for this repository). The menu on the left
 
 - `index.html`: the lesson list and progress menu
 - `study-plan.html`: the dated study plan and Careers Project steps
-- `lesson-0-warm-up.html` through `lesson-32-energy-review.html`: one file per lesson
+- `lesson-0-warm-up.html` through `lesson-35-wave-interference.html`: one file per lesson
 
 Each page is self-contained and needs no installs.
